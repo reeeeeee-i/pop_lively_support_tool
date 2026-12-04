@@ -862,6 +862,19 @@
   },
   {
     "ver": "pop'n music High☆Cheers!!",
+    "genre": "スターリーハイパートランス",
+    "title": "Acrux",
+    "artist": "BlackY",
+    "bpm": "168",
+    "easy": 17,
+    "normal": 33,
+    "hyper": 45,
+    "ex": 49,
+    "pack": "",
+    "music_id": "bc83286d-6350-4ea7-812b-b7a6707d9c06"
+  },
+  {
+    "ver": "pop'n music High☆Cheers!!",
     "genre": "セレスタル",
     "title": "Oort",
     "artist": "Yvya",
@@ -911,6 +924,19 @@
     "ex": 49,
     "pack": "",
     "music_id": "3dd9ac67-e5a8-46a7-8b25-8bcf307f77ac"
+  },
+  {
+    "ver": "pop'n music High☆Cheers!!",
+    "genre": "禅ジャズ2",
+    "title": "月華寥明",
+    "artist": "TOMOSUKE feat.あさき",
+    "bpm": "210-290",
+    "easy": 19,
+    "normal": 34,
+    "hyper": 46,
+    "ex": 50,
+    "pack": "",
+    "music_id": "8c599b67-b7d0-4ca0-8586-2ea6ccc96f99"
   },
   {
     "ver": "pop'n music High☆Cheers!!",
@@ -1730,7 +1756,7 @@
     "title": "Usual Days",
     "artist": "EGOISTIC LEMONTEA",
     "bpm": "130-134",
-    "easy": 6,
+    "easy": 8,
     "normal": 14,
     "hyper": 22,
     "ex": 37,
