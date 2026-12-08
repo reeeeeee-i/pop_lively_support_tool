@@ -115,6 +115,7 @@ build_exe_options = {
         "src.classes",
         "src.config",
         "src.config_dialog",
+        "src.controller_input",
         "src.cpu_affinity",
         "src.define",
         "src.direct_window_capture",

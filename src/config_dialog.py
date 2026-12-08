@@ -7,12 +7,16 @@ from PySide6.QtWidgets import (
     QCheckBox, QComboBox, QListWidget, QListWidgetItem, QSlider, QSpinBox, QTabWidget,
     QTextEdit, QVBoxLayout, QWidget,
 )
-from PySide6.QtCore import Qt
+from PySide6.QtCore import Qt, QTimer
 
 from src.config import CAPTURE_METHODS, Config, UPDATE_CHECK_MODES, LAST_SONG_DISPLAYS, FALLBACK_SECONDS_RANGE, JPEG_QUALITY_RANGE
+from src.controller_input import TARGET_KEYS, ButtonCapture, JoystickReader
 from src.funcs import load_ui_text
 from src.logger import LOG_MAX_SIZE_MB_RANGE
 from src.music_list_fetch import DEFAULT_MUSIC_LIST_URL
+
+# 割り当ての入力待ちで、コントローラーを読む間隔
+_CAPTURE_INTERVAL_MS = 20
 
 # 1920x1080 のリザルト画面を保存したときのファイルサイズの目安 (KB)。実測の平均値
 _PNG_SIZE_KB = 1630
@@ -151,6 +155,8 @@ class ConfigDialog(QDialog):
         behavior_vbox.addWidget(self._chk_diagnostics)
         layout.addWidget(behavior_group)
 
+        layout.addWidget(self._build_controller_group())
+
         # ログ
         log_group = QGroupBox(self.ui.feature.log_group)
         log_form = QFormLayout(log_group)
@@ -197,6 +203,100 @@ class ConfigDialog(QDialog):
 
         layout.addStretch()
         return tab
+
+    def _build_controller_group(self) -> QGroupBox:
+        """コントローラーのボタンをテンキー 0 / 1 に割り当てる欄"""
+        group = QGroupBox(self.ui.feature.controller_group)
+        group.setToolTip(self.ui.feature.controller_tip)
+        form = QFormLayout(group)
+        self._controller_assignments: dict = {}
+        self._controller_labels: dict[str, QLabel] = {}
+        self._controller_buttons: dict[str, QPushButton] = {}
+        for key in TARGET_KEYS:
+            button = QPushButton(self._assign_button_text(key))
+            button.setAutoDefault(False)
+            button.clicked.connect(lambda _=False, k=key: self._toggle_capture(k))
+            clear = QPushButton(self.ui.feature.controller_clear)
+            clear.setAutoDefault(False)
+            clear.clicked.connect(lambda _=False, k=key: self._clear_assignment(k))
+            label = QLabel()
+            row = QHBoxLayout()
+            row.addWidget(label, 1)
+            row.addWidget(clear)
+            form.addRow(button, row)
+            self._controller_buttons[key] = button
+            self._controller_labels[key] = label
+        self._lbl_controller_status = QLabel()
+        self._lbl_controller_status.hide()
+        form.addRow(self._lbl_controller_status)
+
+        self._capture_key = ""      # 入力待ちのキー (空=待っていない)
+        self._capture: ButtonCapture | None = None
+        self._joystick: JoystickReader | None = None
+        self._capture_timer = QTimer(self)
+        self._capture_timer.setInterval(_CAPTURE_INTERVAL_MS)
+        self._capture_timer.timeout.connect(self._poll_capture)
+        return group
+
+    def _assign_button_text(self, key: str) -> str:
+        return self.ui.feature.controller_assign.format(
+            number=key.removeprefix("numpad"), action=self.ui.feature.controller_actions[key]
+        )
+
+    def _show_assignments(self) -> None:
+        for key, label in self._controller_labels.items():
+            entry = self._controller_assignments.get(key)
+            label.setText(
+                self.ui.feature.controller_assigned.format(**entry)
+                if entry else self.ui.feature.controller_unassigned
+            )
+
+    def _toggle_capture(self, key: str) -> None:
+        """入力待ちを始める。同じボタンをもう一度押したら中止する。"""
+        same = self._capture_key == key
+        self._stop_capture()
+        if same:
+            return
+        if self._joystick is None:
+            self._joystick = JoystickReader()
+        self._capture = ButtonCapture()
+        self._capture_key = key
+        self._controller_buttons[key].setText(self.ui.feature.controller_waiting)
+        self._poll_capture()    # 今押されているボタンを覚える
+        self._capture_timer.start()
+
+    def _poll_capture(self) -> None:
+        states = self._joystick.read()
+        self._lbl_controller_status.setText(self.ui.feature.controller_no_device)
+        self._lbl_controller_status.setVisible(not states)
+        entry = self._capture.feed(states)
+        if entry is None:
+            return
+        # 同じボタンは 1 つのキーにだけ割り当てる
+        self._controller_assignments = {
+            k: v for k, v in self._controller_assignments.items() if v != entry
+        }
+        self._controller_assignments[self._capture_key] = entry
+        self._stop_capture()
+        self._show_assignments()
+
+    def _stop_capture(self) -> None:
+        self._capture_timer.stop()
+        if self._capture_key:
+            self._controller_buttons[self._capture_key].setText(
+                self._assign_button_text(self._capture_key)
+            )
+        self._capture_key = ""
+        self._lbl_controller_status.hide()
+
+    def _clear_assignment(self, key: str) -> None:
+        self._stop_capture()
+        self._controller_assignments.pop(key, None)
+        self._show_assignments()
+
+    def done(self, result: int) -> None:
+        self._stop_capture()
+        super().done(result)
 
     def _build_record_tab(self) -> QWidget:
         tab = QWidget()
@@ -392,6 +492,8 @@ class ConfigDialog(QDialog):
         self._chk_all_monitors.setChecked(self.config.direct_capture_all_monitors)
         self._chk_keep_on_top.setChecked(self.config.keep_on_top)
         self._chk_single_cpu.setChecked(self.config.lively_single_cpu)
+        self._controller_assignments = dict(self.config.controller_key_assignments)
+        self._show_assignments()
         self._cmb_last_song.setCurrentIndex(max(0, self._cmb_last_song.findData(self.config.last_song_display)))
         self._spin_log_size.setValue(self.config.log_max_size_mb)
         self._edit_music_list_url.setText(self.config.music_list_url)
@@ -429,6 +531,7 @@ class ConfigDialog(QDialog):
         self.config.direct_capture_all_monitors = self._chk_all_monitors.isChecked()
         self.config.keep_on_top                 = self._chk_keep_on_top.isChecked()
         self.config.lively_single_cpu           = self._chk_single_cpu.isChecked()
+        self.config.controller_key_assignments  = dict(self._controller_assignments)
         self.config.last_song_display           = self._cmb_last_song.currentData()
         self.config.log_max_size_mb             = self._spin_log_size.value()
         self.config.update_check_mode           = self._cmb_update_mode.currentData()

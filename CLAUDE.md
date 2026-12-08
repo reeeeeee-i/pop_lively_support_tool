@@ -4,7 +4,7 @@
 
 ## プロジェクト概要
 
-`pop_lively_support_tool`: pop'n music Lively 向けの非公式サポートツール（Windows 専用の PySide6 デスクトップアプリ）。ゲーム画面の映像を読み取り、打鍵数のカウント、スコア記録、統計、スクリーンショット保存、OBS WebSocket 連動を行う。ゲームのメモリ・通信には触れない（画面キャプチャのみ）。ライセンスは Apache-2.0。
+`pop_lively_support_tool`: pop'n music Lively 向けの非公式サポートツール（Windows 専用の PySide6 デスクトップアプリ）。ゲーム画面の映像を読み取り、打鍵数のカウント、スコア記録、統計、スクリーンショット保存、OBS WebSocket 連動を行う。ゲームのメモリ・通信には触れない（ゲームの読み取りは画面キャプチャのみ）。利用者が割り当てた場合に限り、コントローラーのボタンをテンキー入力に変換して送る。ライセンスは Apache-2.0。
 
 - 言語・UI 文言・コミットメッセージ・コメントはすべて**日本語**
 - Python 3.11 以上、依存管理は [uv](https://docs.astral.sh/uv/)（`pyproject.toml` / `uv.lock`）
@@ -14,7 +14,7 @@
 
 ```bash
 uv sync                                    # 仮想環境 (.venv) を作る
-python -m unittest discover -s tests -v    # テスト（署名・取得・更新・バナー・起動時更新）
+python -m unittest discover -s tests -v    # テスト（署名・取得・更新・バナー・起動時更新・コントローラー割り当て）
 python manage_db.py stats                  # DB 管理 CLI (import-music / export-csv / import-csv / stats)
 ```
 
@@ -32,6 +32,7 @@ python manage_db.py stats                  # DB 管理 CLI (import-music / expor
   - データ: `db.py`（SQLite・CSV 入出力）, `score_manager.py`, `option_master.py`, `score_stats.py`
   - UI: `config_dialog.py`, `obs_dialog.py`, `score_dialog.py`, `stats_dialog.py`, `chart_widgets.py`, `update_dialog.py`, `diagnostics_dialog.py`, `ui_jp.py`（UI 文字列）
   - 配布物の保護・更新: `signing.py`, `ed25519.py`, `trusted_keys.py`, `secure_http.py`, `music_list_fetch.py`, `updater.py`, `app_version.py`
+  - 入力変換: `controller_input.py`（HID コントローラーのボタン → テンキー 0 / 1。winmm で読み SendInput で送る）
   - その他: `classes.py`（データクラス・列挙型）, `config.py`, `define.py`（座標・ハッシュ定数）, `funcs.py`, `logger.py`, `cpu_affinity.py`, `startup_check.py`, `diagnostics.py`, `session_image.py`
 - `tools/` — 開発者用スクリプト（テンプレート生成 `build_*_templates.py`、`fetch_wiki.py`、`fetch_banners.py`、`check_music_list.py`、`sign_release.py`、アイコン生成など）
 - `generate_music_list.py` — Wiki の HTML から `popn_music_list.json` を生成
@@ -78,6 +79,11 @@ python manage_db.py stats                  # DB 管理 CLI (import-music / expor
 - 座標・色・ハッシュなどの定数は `src/define.py` にまとめる。ゲームのアップデートでレイアウトが変わると認識が壊れるため、座標は 1920x1080 基準で扱い、キャプチャ方式（DXCAM / 旧直接取得 / OBS）による縦位置・倍率の違いに注意する
 - 読み誤りが見つかったら、スクリーンショットと正解値を `tools/build_*_templates.py` の `SAMPLES` に追加して再実行し、`*_templates.py` を作り直す。診断データ（`diagnostics/`）で確定した値は自動でサンプルに使われる
 - 画像認識の変更は、手元のサンプル画像で前後比較して精度が落ちていないことを確認する
+
+### 入力の送信
+
+- キー入力の送信は、利用者の操作 1 回に対して 1 回だけにする（連打・マクロ・自動操作を追加しない）。既定は未割り当て（何も送らない）
+- 設定画面を開いている間は送らず、終了・停止・機器の取り外しでは押したままのキーを必ず離す
 
 ### 設定・UI
 

@@ -113,6 +113,19 @@ class UIText:
             "食い違ったプレー画面を diagnostics フォルダに保存します。保存したデータは、メニュー → データ →\n"
             "認識診断 で正解値を確定すると、テンプレート作成ツールのサンプルにできます。"
         )
+        controller_group                = "コントローラーのボタンをテンキーに割り当て"
+        controller_assign               = "{action}（テンキー{number}）のキーを設定"
+        controller_actions              = {"numpad0": "SUDDEN 切替", "numpad1": "HIDDEN 切替"}
+        controller_waiting              = "ボタンを押してください... (クリックで中止)"
+        controller_clear                = "解除"
+        controller_unassigned           = "未割り当て"
+        controller_assigned             = "ボタン {button} (VID {vendor:04X} / PID {product:04X})"
+        controller_no_device            = "コントローラーが見つかりません"
+        controller_tip                  = (
+            "テンキー0 は SUDDEN 切替、テンキー1 は HIDDEN 切替です。\n"
+            "割り当てたボタンを押している間、テンキーの入力を送ります。入力は、その時に前面にある画面に届きます。\n"
+            "この設定画面を開いている間は、入力を送りません。"
+        )
         score_skip_retire               = "retire 時は保存しない"
         score_skip_retire_tip           = (
             "リタイアしたプレー（リザルト画面に「Retire」と表示されるプレー）のスコアを記録しません。\n"
