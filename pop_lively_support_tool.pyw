@@ -27,6 +27,7 @@ from PySide6.QtWidgets import (
 
 from src.config import Config
 from src.classes import DetectMode, PopnJudge, PopnOptions, format_song
+from src.controller_input import ControllerKeyMapper
 from src.cpu_affinity import LivelyCpuAffinity
 from src.screen_reader import ScreenReader
 from src.option_reader import GUIDE_SE_ON
@@ -189,6 +190,10 @@ class MainWindow(QMainWindow):
         self._affinity_timer = QTimer(self)
         self._affinity_timer.timeout.connect(self._update_cpu_affinity)
         self._affinity_timer.start(_CPU_AFFINITY_INTERVAL_MS)
+
+        # コントローラーのボタン → テンキー入力 (割り当てがあるときだけ動く)
+        self.controller_mapper = ControllerKeyMapper()
+        self.controller_mapper.set_assignments(self.config.controller_key_assignments)
 
         # ウィンドウ位置・サイズ復元
         self.setGeometry(
@@ -915,7 +920,15 @@ class MainWindow(QMainWindow):
     def _open_settings(self):
         from src.config_dialog import ConfigDialog
         dlg = ConfigDialog(self.config, self)
-        if dlg.exec():
+        # 設定中のボタン操作は、キー入力にしない
+        self.controller_mapper.set_paused(True)
+        try:
+            accepted = dlg.exec()
+            if accepted:
+                self.controller_mapper.set_assignments(self.config.controller_key_assignments)
+        finally:
+            self.controller_mapper.set_paused(False)
+        if accepted:
             self.config.save_config()
             self.config.apply_log_settings()
             # キャプチャ方式の変更を反映
@@ -1013,6 +1026,7 @@ class MainWindow(QMainWindow):
     def closeEvent(self, event):
         self._timer.stop()
         self._affinity_timer.stop()
+        self.controller_mapper.stop()
         self._save_session_log()
         # ウィンドウ位置・サイズを保存
         geo = self.geometry()

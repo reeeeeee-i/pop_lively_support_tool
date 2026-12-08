@@ -5,6 +5,7 @@ import json
 import os
 import traceback
 
+from src.controller_input import normalize_assignments
 from src.music_list_fetch import DEFAULT_MUSIC_LIST_URL
 from src.logger import (
     DEFAULT_LOG_MAX_SIZE_MB, LOG_MAX_SIZE_MB_RANGE, get_logger, set_log_max_size_mb,
@@ -30,6 +31,7 @@ _KEYS = (
     "language",
     "keep_on_top",
     "lively_single_cpu",
+    "controller_key_assignments",
     "last_song_display",
     "log_max_size_mb",
     "score_csv_path",
@@ -102,6 +104,8 @@ class Config:
         self.main_window_height: int = 340
         self.lively_single_cpu: bool = False
         """Lively の CPU 割り当てを 1 コアに絞る（ロード時間短縮）"""
+        self.controller_key_assignments: dict = {}
+        """テンキー 0 / 1 に割り当てたコントローラーのボタン (src/controller_input.py の形式。空=無効)"""
         self.last_song_display: str = "title"
         """メインウィンドウの「最後にプレイした曲」の表記。'title'=曲名 / 'genre'=ジャンル名 / 'genre_title'=ジャンル名(曲名)"""
         self.log_max_size_mb: int = DEFAULT_LOG_MAX_SIZE_MB
@@ -198,6 +202,7 @@ class Config:
                 self.music_list_serial = 0
             if not isinstance(self.music_list_url, str) or not self.music_list_url.strip():
                 self.music_list_url = DEFAULT_MUSIC_LIST_URL
+            self.controller_key_assignments = normalize_assignments(self.controller_key_assignments)
             if self.last_song_display not in LAST_SONG_DISPLAYS:
                 self.last_song_display = "title"
             if self.result_screenshot_format not in SCREENSHOT_FORMATS:
