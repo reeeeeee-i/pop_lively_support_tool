@@ -1960,6 +1960,19 @@
     "music_id": "a0987fda-2c32-4935-a45b-7b7cf00f4612"
   },
   {
+    "ver": "pop'n music High☆Cheers!!",
+    "genre": "エレクトリックポンプ",
+    "title": "Snow Goose",
+    "artist": "泉 陸奥彦",
+    "bpm": "200",
+    "easy": 11,
+    "normal": 26,
+    "hyper": 39,
+    "ex": 48,
+    "pack": "",
+    "music_id": "3f564404-aa85-4794-8d8b-da6449d2d1a1"
+  },
+  {
     "ver": "pop'n music",
     "genre": "アニメヒーロー",
     "title": "The theme of GAMBLER Z",
