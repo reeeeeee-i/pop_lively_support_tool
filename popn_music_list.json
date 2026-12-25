@@ -1969,8 +1969,21 @@
     "normal": 26,
     "hyper": 39,
     "ex": 48,
-    "pack": "",
+    "pack": "jb2",
     "music_id": "3f564404-aa85-4794-8d8b-da6449d2d1a1"
+  },
+  {
+    "ver": "pop'n music High☆Cheers!!",
+    "genre": "ウィザウチュナイ-アハト-",
+    "title": "I・MA・SU・GU ALL RIGHT! -Renewal-",
+    "artist": "VENUS",
+    "bpm": "158",
+    "easy": 10,
+    "normal": 27,
+    "hyper": 38,
+    "ex": 45,
+    "pack": "",
+    "music_id": "1868eb1e-5d58-48ab-b6aa-3a0ef346a931"
   },
   {
     "ver": "pop'n music",
@@ -12515,7 +12528,7 @@
     "normal": 24,
     "hyper": 36,
     "ex": 43,
-    "pack": "",
+    "pack": "jb2",
     "music_id": "a1cdda28-4fdf-4257-bb28-9f471cff79aa",
     "banner": "hIJ5hIN+goB8goB9dnRyioiEfXlwlJOOjIqBfXx5i4Vhtq94iIVwY2RkkZJgnJpfgYF/goF+g4GAioiGd3VziYiGiINzk4+DkYOCin58q6Njq6ZpkIZnZ2llgoJle3tweXl3fHp4gH18hIKBgoB+e3Zvi4V0kYyIkISBo2hdp3JYk4ptd3RsZ2doZWVobGxniYhviop0eXZlfnx4h4R6i4RwkYlrnJqFnJKAup52t4lonZVtiohvbWxkY2NsmJZ0"
   },
@@ -13368,7 +13381,7 @@
     "normal": 28,
     "hyper": 40,
     "ex": 48,
-    "pack": "",
+    "pack": "jb2",
     "music_id": "eaf1b62a-8568-404f-aff8-6ade8c38e5d5",
     "banner": "anF9boCMdY+Wco6UcZGTaoGLcYOKb4CJcHaCeHiEcHCAZ2eCYGGBaWqIcHGKbm6Kc32AfYyQe4uPeomLfIqNfY+ReouNfIeNh4WRfHuHgH+GeHeJXV2AX2CEa2yJaWuDj4+PdIiLeYuPd4yPepKUa5WZap+ma4KkfnqmZmSYkImhnZehgn+XZmaHXmB4VlxfcYaLbomOdpGUco+RfZCRepmdfY+fcm+hfYGecnObhYWefX2edG6XX1+KXl+KXF94"
   },
@@ -13424,7 +13437,7 @@
     "normal": 23,
     "hyper": 33,
     "ex": 46,
-    "pack": "",
+    "pack": "jb2",
     "music_id": "99432285-0f53-43c9-bdb5-2507f916d414",
     "banner": "nouSl4WRXnueY3GVZW+TZnGTa26QjneLk4eQh3WIgmCDhVZ8jVt6eHSEiHyHeGZ9nYiQnHKCgG+JmXqInHmGnYSNnoePlXWFk46WiXuLcYKca2aKg1x8R3Bbi4eLeG+Fgm6IfnKLb3WTem6Kf3WNgXKLm3aFkW+EnoKMjoSRX2uRYzh/hk55jml/jnF8d1x9h2yFkYCOi3qLjniKlISQlYSQj3eIkGB8hmyFhHGIenONiVmDk2J+mHSFj1N9iVt7"
   },
@@ -15244,7 +15257,7 @@
     "normal": 27,
     "hyper": 36,
     "ex": 45,
-    "pack": "",
+    "pack": "jb2",
     "music_id": "c6f80241-ee98-4100-8c12-55eb2c457449",
     "banner": "lX6Th3WTjHqSnIOOnICEloOGl3uMjHiTk4KfenihhXmXZl+GfG+Xinycjn+bfHeednGScW2Vem2QfG6Pam6UaG+WdHGYkHSDgnSNaWiHcHCGfnF8cXGJZ4GVgIugeIKek2+Ik3mLl3eKkHSSh4CgjHyhiHijil6DiHKQbFx4fWZrhWtobV1lZIOHlZyddYqNcomGo2Zqkn+Iln2Ii3iFbIyjc3uYgW6PeWyHXlVqa1VgemBnZ15rW4N7aHSAboV+"
   },
@@ -17862,7 +17875,7 @@
     "normal": 29,
     "hyper": 41,
     "ex": 48,
-    "pack": "",
+    "pack": "jb2",
     "music_id": "723c865a-e0bb-4490-8372-8c685a66ff45",
     "banner": "ZGNidXx3f4iEfoWDgI6Pj5iTl5+enqSkmqGilaCgjJWWipSRiZWSdnl4eoaDY2JhYmFfb3NweHt4f4aBfoeHipWSjZmZkpSUjY2Oj5mXjZWWg4+PhI+Mc3Z2fIiEYmFgYF9daGtoZ2hlgIyJe4iHg42LioWCgnFvc2ppfXp5ipWWhpKTeIJ/bnZ2cH16YWFgYWBfaGhmY2RieYeCcn16gYeFf46MhZCOfYOBhI+Nf42NiZGRdYGAbnl5b3h2YGBf"
   },
@@ -18239,7 +18252,7 @@
     "normal": 28,
     "hyper": 40,
     "ex": 44,
-    "pack": "",
+    "pack": "jb2",
     "music_id": "f5e3525c-ebd5-4d8b-8e33-dcdd1155868e",
     "banner": "kJCQmZmZj4+OlZWVkoR+lIR8m4qBlYV+mId9k39xi3JhkH5ymoBtm4NymHxlm4NxcnJyd36AbX+Jb3FylIF4m4mBm4h+mYV7moZ8m4qCmoR5m4qCm4Z8m4h/m4h+moJ3X21iWI2IWIObWHWFc3hug5FvmI9Yb2ZYm31ZkHpimoyGm4yEm4Z8m4h+m4mAm4N3e2ldaYBwWH6UWH6Ud3pvhIddgn5YeXFYf25Ze2xZeXJvf3Vwf3VwfHFtiHhwiXhw"
   },
@@ -19233,7 +19246,7 @@
     "normal": 26,
     "hyper": 40,
     "ex": 45,
-    "pack": "",
+    "pack": "jb2",
     "music_id": "df86fe54-f5e4-42fd-bbf2-5fe5011c20e6",
     "banner": "gX5+gXp5nJqVnJuWnZuWl5WQkI+LUV5+X4F+fXl1f3t2fnp1gH13gn54g395g395gHl4jYuJnZuWnZuVnZuVh4WCZm1ja3d3b3Fvc3Fvc3Btc3FubWxqdXNwcW9tbm1rgHt5jYuJnZuVnZqVnZqVj5FjZYtZj5mQh3t3hYB7h4F7h4N8iYN9enZzc3Fvb29ugX19iWhxnJiUnZiUkZFbhYM8mZZ9jox6el1MhmxzflNzg0xpjIeBiYWAhoN+hYN+"
   },
@@ -25368,7 +25381,8 @@
     "hyper": 42,
     "ex": 47,
     "pack": "PK20",
-    "music_id": "7ecef836-8f2f-4398-97a9-4f4833be9576"
+    "music_id": "7ecef836-8f2f-4398-97a9-4f4833be9576",
+    "banner": "d3R/RE1aPUhUamZyfXWDiYCHiYOCg4WDgoaHl1+Dl1eDl1WBlXKClmKBlmODlIeCbGt2aGxxf4GDg3uDkX+MinmMi3OCk3Z8lX6OlnKLl4eSl4iSl4qTl2+Kl4eSl4iSaHCBX2VqfX+Cg4OEf4KGW2RwhH+Fh396l4SLl3iNl3+Ql3qOl36Pl3qOl3iNl3qKaW53bXB1dHR4b2pycXV8goqSfoeSfIaShISSf4OOlWaGllSBl1qDl2WHl3iKl4mB"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25395,7 +25409,8 @@
     "hyper": 41,
     "ex": 48,
     "pack": "",
-    "music_id": "c67c08d6-5760-4b15-8a67-b063af35c0d3"
+    "music_id": "c67c08d6-5760-4b15-8a67-b063af35c0d3",
+    "banner": "b19fgm5tl2troGtpoHBvmGlolmNjmmlpmWpqkGRklWtrlXV1h3FxgHR0iIGBfV9fcmZmgmtrkHFwjHp6jXx8jYGAhXt7joiInJqamJeXjomJn56empmZko6Nj4GBjmZmmpOTnZ2dmJeXnJubk5CQko2Nf3R0j4GBjH19ioWFhXt7iYODi318h4KCkYqKgX5+hmpqg3R0f2VlgmRkj3BwhmdnjmVkoHBvk3V1jIGBkIuLgXZ1eWtreGlpg29udl9f"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25504,7 +25519,8 @@
     "hyper": 43,
     "ex": 49,
     "pack": "Li4",
-    "music_id": "4f53b62c-2465-4d52-95fe-437c9c388230"
+    "music_id": "4f53b62c-2465-4d52-95fe-437c9c388230",
+    "banner": "jZSPo6Wco6Seg4qOd3l3dXd3eHNqgnlrhXprd3Jobnh+e3dpg3prd3FmhYaBqqqignxvlpSLnZ+bgYB6fHduenp4hIJ+h4J8gn9+cW9sgH9+hXdmc3Bme29ejouCnp2XhHxql4dqn5+WnZyWmIx1gnpndXJtd3JqdXJtc3JvjHhgh3ddgHJfh3Vgdm9oioR8f3lrlYtvqqSbp6eknZqTk4hxenhzgXltfHp0endziHlijHpdiXpjfWxci35uj4l8"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25517,7 +25533,8 @@
     "hyper": 34,
     "ex": 41,
     "pack": "IIDX2",
-    "music_id": "0175c30e-034c-417f-9543-5e5438d82065"
+    "music_id": "0175c30e-034c-417f-9543-5e5438d82065",
+    "banner": "f3OJgHWHeGd5fGt/fm6CgHCDgnGBhHJ+jX58iX6HhXuLf3ySdneTX4egc5ejepmjf212dV5ndFlhel5kgmpxjHN1gHF3hG1ujoGAm5GLmYeGlJKZaIeeYo+jZJCke5ukg3Jxc1hYdlZXe19hfWxvnIR9mod/knxxkoJ6m5aXlo2TkY2XcImcb4edboedc4icmJOSgmlpdVZVdlxai3FymYWAlIeGg3qAjoCGgniRfXSNf3aPf3yTdnqUe3mTeniS"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25530,7 +25547,8 @@
     "hyper": 42,
     "ex": 46,
     "pack": "PK20",
-    "music_id": "7a913e71-f796-47d8-a546-8edeaa677364"
+    "music_id": "7a913e71-f796-47d8-a546-8edeaa677364",
+    "banner": "ZIqUa46XX4mUbI2ThY6ChI+Ge46VeY6Vf5GXgZKXgpCVfomLkXlxl3tyknlxi3BnYYGNYYGNYoKNYoKNY4KNc4qSZIKNYnqGdoWNW2p4X2p4cXeCk312kn54WlZUj3t2a5mfmaCicYWOcn6IbHiDdn6Hb3eCdHyGY216cnmDo6OinZWRb2dlfXNwem5njnlgSJ2jS5mgY4uSe4F6fIB0cnpzgoV5goV7b3Z6hoqCoJ6QjoJ3iXJrmX93joR6kYl6"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25570,7 +25588,8 @@
     "hyper": 38,
     "ex": 46,
     "pack": "PK20",
-    "music_id": "15fd30c4-e70a-4fd5-b721-62bd9ccc8eba"
+    "music_id": "15fd30c4-e70a-4fd5-b721-62bd9ccc8eba",
+    "banner": "i31WnJxPjY1OmppPlH9fmIBfkXRgnIZnlYB4jIBjjohvl4F7nIN0nIBunIFvnIFwhIRSkJBbhoVljYd0lXp4l3NzlXFrmG9um3d2m3Vzmnp4mnNwmG9smXFrmXFrmm9qjIxXhoCAhYKEkoeGj4F/hoOCiHdylXZ0mnV0nHN0nHN1mHVumHBqmXRpmHxnlIlod3ldfHlmhXp4iHx7fXp1jJCHin5tlYB3lIJ8mX99nGxyl3l3lnx4m319lYF6iXxz"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25583,7 +25602,8 @@
     "hyper": 43,
     "ex": 48,
     "pack": "PK20",
-    "music_id": "a09c1c17-edcc-4980-b036-ab8a6afc8a51"
+    "music_id": "a09c1c17-edcc-4980-b036-ab8a6afc8a51",
+    "banner": "inV/f3aOdXaRcnKRg3ORl3KRl3STl3aTl3KUlGWQh0lrjFpzfXl9a4uTcYCEd3d0kXt8l2iTl22Ul26Ul22Ul2yTl26Ul2qUl22UiG+RiW2NdmpwZ4aNZoKJaYeOa4CFk3J5l2KPl12Ql1mRl1+Rl26Ul2yUl2eTl2+UiHCHiXuDZWNmWHF2dnp7eXt6a2l0lntyl2eHl2uBl2+HlnSRlWCRlmWRlXSSinmUeYqUbYWJaH+EeHF1cGZdeGtrh294"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25665,7 +25685,8 @@
     "hyper": 34,
     "ex": 43,
     "pack": "版",
-    "music_id": "21602a5a-081e-4aaa-a2aa-c995ffaf6d32"
+    "music_id": "21602a5a-081e-4aaa-a2aa-c995ffaf6d32",
+    "banner": "jJGUiYyPiImLjY6RlZWVj4+Pl5WTlpWToKKfn6CcjI2KZGFhgH5+gGNhdUxKbGBfb2hpdnBwc25ud3Fxb2lpcWpqc21sh4OBjIuHj4yHdXNva2lpbmxsW1dWbWpgkpF+fn6Df4CDg4OFfnZ2cmlpd29vcGdmdW1scm1sd3JwhIR+b21keHVtiId8mJZ/oJ6BiYyVi4+WjJCTjIiHg4B+jIiGjouHkZGMj5WMlZiRnJyXhoR3kIuBlI2GioZ+jYyB"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25678,7 +25699,8 @@
     "hyper": 43,
     "ex": 49,
     "pack": "PK20",
-    "music_id": "82541801-8018-4b88-8301-9e5e81e36810"
+    "music_id": "82541801-8018-4b88-8301-9e5e81e36810",
+    "banner": "g2+SdXCRcXuDZZhjc4lyfoB1eoh7bJB0hpGIdnV6iXWAyZ+SromFq2Z8h2hzcmNndXF3fXl7g3+AfYB8e316gIF+bZR4cH10gIOBf3p2jn5toYp3j3l6em93g2FuemNrmXeHfJSKcZyLhoCBg3R6gYqGcY2BiJOOop2blo2Ifmxhd2hfint2nJychYKDaGFdfbOdno2Vl4WMjYuLk5WTi4mIaWZmaWdnYFxbfXt2rKiDcnFlhXNrmHpvgXd2j3hp"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25691,7 +25713,8 @@
     "hyper": 44,
     "ex": 49,
     "pack": "PK20",
-    "music_id": "2fb04bcd-6888-4bcb-a138-dbd26e876178"
+    "music_id": "2fb04bcd-6888-4bcb-a138-dbd26e876178",
+    "banner": "jWt7jGlwimludmdvhWx4j2l4lXJqmH9xl4Jwim9xiYSCk39vinZfbWVkmGSBjXRsgHx+gnx/gnx/hXN8gn6AgH1+h2t2gX+Ag4KDinV6koiEpaWikIpzi3ZhpnGBpYVgooGAlWh1inN/jml8j2t7iGh3jG56imh3lGBwg19ifWdminp3mZOMjYl8pYhwqJ5ep5+HopaBiGdwh2hvj2hyiWhvhWhwkGl9omGBl2htmYNumZSBqKOdmpiXkWp/jHJ9"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25704,7 +25727,8 @@
     "hyper": 42,
     "ex": 48,
     "pack": "Li4",
-    "music_id": "5bf90bca-b1b0-46ac-b6f1-01115d76c33e"
+    "music_id": "5bf90bca-b1b0-46ac-b6f1-01115d76c33e",
+    "banner": "cXByeXd7dHR5fX2Cd3uBc4GJgISJeoKJf4SKfICFcnd9eHh9cnJ2eXh7eXd7eXd7bWxub3J2b3V7eH+Fe4eOhpGZiI+VgYuSg4uRfoSKfHyBeXqAc3R5e3p/dnR4dHJ1YmRlZm91Z3R9iY+VkpqgmJ6kmJ+lmaClj5eei5SbfYeOc3yEbXJ5bG1ycnF1cnF0YmRlZ3B1aXmCk5eboKGlpaWnpaWopqWoh46Vg4uTeYKKZW52ZGltY2VoYmNkYmNk"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25731,7 +25755,8 @@
     "hyper": 40,
     "ex": 47,
     "pack": "PK20",
-    "music_id": "ef531821-3af1-4292-bf59-007bbb962f8a"
+    "music_id": "ef531821-3af1-4292-bf59-007bbb962f8a",
+    "banner": "WW2cTmWBUmN0WWJvanWTZXKRanWObneJlJaLnZ2Eg4h2eId7YnxskJ2BjZd6ZoRwgYObb3uMcHiJcHuNcHiIc3SFdniIbniFe4GDd4CHbHZ8bn6BmqF+ubuPjpF7c3RleHqlZXiPYnKJYG6IgXiQZ3iOZG+GZniMZXeEbX+KZXeDdn96n516rK+GjJKGmZmUinGPcmt+fHuPhIWYhXuMioWSeHp/iYqKiIuDiot7dnpyioR3rZFvj4RikI+GfHNl"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25744,7 +25769,8 @@
     "hyper": 39,
     "ex": 44,
     "pack": "IIDX2",
-    "music_id": "a6b84b91-e303-4dbe-9a05-0325dd635906"
+    "music_id": "a6b84b91-e303-4dbe-9a05-0325dd635906",
+    "banner": "c4Cddn6WcXuXdn6XgIehbnyedYKhbXaPfoSYdHV9bnJ+d4KdeYejcoChe4WgbHmafYiigIqjcn2agIqkj5ese4ekho+ocHyaiZKpeXuHdHeBfYaggoymi5Oqh5CodYGgfoeedn2Tc3uRbXWManCBdYCZa258c3J3Z2dscG9xY2NmaGVucGx4aGVuaWdyamd0eoKWe4GTeH+SeIGaeX6TgIWYfX6PZ2dpZ2dqamhoZ2Vpend/b3KBgHuAdW5ycXOC"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25771,7 +25797,8 @@
     "hyper": 42,
     "ex": 48,
     "pack": "PK20",
-    "music_id": "7399e900-ce73-429a-b298-6eefa4cc8af0"
+    "music_id": "7399e900-ce73-429a-b298-6eefa4cc8af0",
+    "banner": "nZ2WendqbWdeb2lhhHxvnJmOnp6dmZuTlpeImop3mINul3ltlnNtlnVxl29jmnNfh2tkiX9yk4V4gXZukYd5npuUnp2clXh4k25ulHNzlnp6lXZ2k3Bwk25ulGphk2VdcmRdkYZ3kH10g4B7gn90lYp8l4GAk29vk21tk25ukmppkmtrk21tlHNzlHFvlnd2d2tjiIJyhndui3VwfnRpkoB5lHJylHRzlIJ8l35zmYRxmX1tmnlrm3dlnIBynIBz"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25798,7 +25825,8 @@
     "hyper": 34,
     "ex": 41,
     "pack": "RB1",
-    "music_id": "6b3d2d62-d789-4eb5-8f70-b501d9280e2b"
+    "music_id": "6b3d2d62-d789-4eb5-8f70-b501d9280e2b",
+    "banner": "goCChYOFhYOFkI+QkZGSkpGSjYyNl5eXjo2NkI+QhIOEnZ2dmJiYUE9PS0tLnJyccG1xdnN2c3BzgH6Ag4GDgH6AeHZ5jIuMZmNkX1xecG1vnJycmpqagX99WkxMkZGRjo2OdXJ1e3l8fHt+dXN1gYCChoeJkJSVdHx/dX2BdH+Ego6ThY+Tinl6c2NkZWdojYyNend6dnp+enx/f31/h4aIdoKIg5CVh5CTiIqMh4CEfH2Di29xe3F0enN1W2Ro"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25825,7 +25853,8 @@
     "hyper": 41,
     "ex": 46,
     "pack": "PK20",
-    "music_id": "b4b2b7c2-5ff1-4e71-891e-c06c3cbbe6bb"
+    "music_id": "b4b2b7c2-5ff1-4e71-891e-c06c3cbbe6bb",
+    "banner": "V4CMR2+TYHiRYXeORnifb3+PX26FcYSVd4qYd4qYdouXe4uXfIuXfoqUgoeUh4iVSY+bTGqEjoeHmpGPTm6RaHSSbXGOb3GPcXKPbXKOdXmSc3WQc3SQdHaQb3CObm+OdH2LY3B6lYyJjYCEYm+HbH2RfIGVf3+VenqTcnGQeHuSgoOWgIGVe3uTc3SQdHaQfliBY292fHJuenZ2YmtvYW+MX3WXdn+Wh36ZhX2YgXmVhnyWh4OXjomZkpKbnZSe"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25865,7 +25894,8 @@
     "hyper": 40,
     "ex": 46,
     "pack": "",
-    "music_id": "6f422ba6-124d-4b60-8ef6-7f754dec8985"
+    "music_id": "6f422ba6-124d-4b60-8ef6-7f754dec8985",
+    "banner": "YWJjYGpue4CFgYqQipSagoiLhY6Ui5SbjpedipCVjJSZjZacfoiNbXR3YWJkYGBhXV1ddnh7gYeMhI+UjJSYiJKWi5SYhpCVjZSXcnN2ipKXfoySiJCVcXh7X19gYGFhbm5uhIWGeHx+iIyOjJCRio6Oh4yPjZGUh4uOc3h7jJCSiY2Qe3+BeX2AYWJjYGFjXV1dZmdpbW1uc3Z3gYeJhYmQkpKTi5GUgYeNeXuAi4uOiIqNdHV3dHZ4YmJkZmhr"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25878,7 +25908,8 @@
     "hyper": 38,
     "ex": 48,
     "pack": "PK20",
-    "music_id": "a214cd98-5b89-41f9-950b-c9bb27bc0178"
+    "music_id": "a214cd98-5b89-41f9-950b-c9bb27bc0178",
+    "banner": "cWBghHBvmW1somxqonJxmmpqmGRkm2pqm2xrk2VllXBwlXRzkXx8iX19g3l5ioWFcWZmg2dnlnl3kH9/kYGBh3V1iXJyloyMko2NqampmZmZioCAnJubioODmIWFjnt7mJWVp6amjIuLhIKClI6OioKCjHt7hHBwhXV1lpCQh4CAkImJlJKShXFwhmNje2ppiWtrg3FxhGdmhmZlknNyiGlpkGZmonJxkYKCiXp6iHd3gXNzd2dnemVli3JyeWBg"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25905,7 +25936,8 @@
     "hyper": 37,
     "ex": 45,
     "pack": "PK20",
-    "music_id": "90107f7d-4062-48c9-a188-906f52d18b02"
+    "music_id": "90107f7d-4062-48c9-a188-906f52d18b02",
+    "banner": "inFvjXJvinp8mJGPloKBi4qRjod9mYRtnZh0mI9xi3Vtil9Um5iYkIaBoXFsp5eOiW1mmY6JfouYa4SFcHt5b4qKeYiYclxcd2JddW1whH1/fHd7dn6PfX2LnWxoo394fXuDgo2VZ5FqXINZcW1QXohbdI92gnVvgG1ukZaciJKdioSLi4SKgHt/h3t/hnh7gHt/dpaBaIBiY3JYZHBdbIRoa4Fqhnh3ipSgh4+YiJGakoOFj5afj5egf3l7f2Re"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25918,7 +25950,8 @@
     "hyper": 43,
     "ex": 49,
     "pack": "IIDX2",
-    "music_id": "3845d915-cfc5-4079-8802-09db7da212d5"
+    "music_id": "3845d915-cfc5-4079-8802-09db7da212d5",
+    "banner": "jYh5jYh4j4t9kY2AiIF2gHdrkoh1ioFxgHVjgnVdf29UiHZOkn9Rk4NYk4NakoFak4+DlJCFl5WMl5WLkoyCgXlwf3Vmgndkem1bgXNffG9bh3dUkn5OlIVdk4dokINgmZaLlZGFm5qTiIN6h4F5iYFyi39qiIByhHttiIByhHpogHNgi3pVk4Nbloxvlo55nZqSnJmQnpyVkoyFioR7in9nkouAioN5hXprhXlqgHdrfnNjj4FhkYNdl452mZSE"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25931,7 +25964,8 @@
     "hyper": 33,
     "ex": 44,
     "pack": "PK20",
-    "music_id": "1d7a1ecf-824e-422d-964c-8314ad952e5a"
+    "music_id": "1d7a1ecf-824e-422d-964c-8314ad952e5a",
+    "banner": "h3Bui3JvloF5nZSOkYGCj4yOjIV5kIBumZRzlo5yiHBog1xTmZaWm4Z7nnBro5SLhmxml4yGn56Wiph9cnlybISIdYSWb2pwcVlVe3F1cnR/c3J3g3+FoX95nm5on312lIeBmZqTbpVsYIVZbXBbZItecYxzd32Hc2xyiJCag46bhH6KeXmIfHuDjXx6ln11kYJ7gJp8a4FmZnRhZHBha4JmZYBef3p/f4ybhY6XhIyWiHuBg4yam52chXdyimRV"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25944,7 +25978,8 @@
     "hyper": 41,
     "ex": 48,
     "pack": "PK20",
-    "music_id": "97e8e135-89c7-42c2-b2de-91d6ecfa97f4"
+    "music_id": "97e8e135-89c7-42c2-b2de-91d6ecfa97f4",
+    "banner": "h3Bui3JvhXd5k42OlYOBjYuOi4V7loJsm5VzlI1yiXJqh2FWl5WVjYJ+l29so5SLh2xml4yHeYeUboSHc3x9boaJdIOVeWpqb2Bea2lwfnJ2d3F2eH2LdniJjGttn312lYeBnZ6Tbp9eXH1mcG9bXIVWeZF5gn9/gXBwjZKZjpSZjYaLjIOHiX18l4B4ln11kYJ7haB6aohUXm5VZXBgbINoa4Jqg3d1i5SdiZGYjZKXi3+EiZGanp2ajntyi2RU"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -25970,7 +26005,8 @@
     "hyper": 44,
     "ex": 50,
     "pack": "PK20",
-    "music_id": "a24a8465-2346-4cd0-9fe7-5c3375c5a0bd"
+    "music_id": "a24a8465-2346-4cd0-9fe7-5c3375c5a0bd",
+    "banner": "eouObIKFbIKEZ32Rd4qOcoaPbH+UeImTkJOJkZqPenVtfnZyl5eXmpqalJWWiY+TaX6Tb3+VanyYUm6YYHWZaHqZaXqaeYmTjpiNkZmRdHJyhHt2eG5ng4KCkZGTe4GFgpWCiJZzdZeGWoGNY3iXYHWYXHSXcIWPc4SVkZmLZHeFVFtgd3JwbmtrW2l9ZW5+iJmBjJdyeJqFaI2KY32VYXmVZ3uWa4GQd4eUkpqTYnR9ZHqFWmNkXWx3eYGGenyH"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26037,7 +26073,8 @@
     "hyper": 43,
     "ex": 49,
     "pack": "RB1",
-    "music_id": "559abfe3-4850-40e0-91d2-ca071e314c4a"
+    "music_id": "559abfe3-4850-40e0-91d2-ca071e314c4a",
+    "banner": "dGpmgHRxh3Vzgm5vgG1wgGtul5KSkIKChnp5gXBvfWxslX2Al3x2cVpVaVVRiGlmgX9/hIKBf35+fHd3gn9/gH19h4B+jIiIgX18gX9/i4iKlXp+ro+EkHBrhGZhgWpqoot2m4J0i4qKhHRzlYmJhHt6kXx0hnp3kn95g31+rIyetpWcsZaMiGhlZldYemhppY5/jX93joaAhoOAl4eCkYSCjX16mI2Jm5iUk4qBsZqjoIaOfmdpgGRpbllafmNi"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26078,7 +26115,8 @@
     "hyper": 40,
     "ex": 45,
     "pack": "IIDX2",
-    "music_id": "5056a1d9-5ec9-411f-b5bc-93759c0afa78"
+    "music_id": "5056a1d9-5ec9-411f-b5bc-93759c0afa78",
+    "banner": "hX5zfHl3d3R0dHJxdXFwfHZwenZygn58fXdzfnFsjnhwgXp1hoR8f3x3joh+raGKh4BzeXJvcmxscWtpcGppeXBqhXlulYV1loV1kXtvmXZrn4p4p6WOmI18l4l2pJiEioJ1enJua2dnbWVkbWhnenBqhnxzo5B7p5R9inhvlntwpJKAtrabqZyEnYx3lod1iIF0eXFucWlnbGVkdHBweXZ0h4aFgHt3e3h0jImFgX97lZCAtLCUrqmSmIp2j4Fx"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26091,7 +26129,8 @@
     "hyper": 40,
     "ex": 46,
     "pack": "IIDX2",
-    "music_id": "67ddce57-26d5-4a33-ac4a-81e049fe6223"
+    "music_id": "67ddce57-26d5-4a33-ac4a-81e049fe6223",
+    "banner": "mWqBknVrknpplHJul2t6knJvj3llkG9vlmt5kHhplW51mmiAmWh/jW1ylmx3mmqAl25+k31ikoRak25vl2p9knduk3J0mGd/lm98lXx4lHJ0mmyDlHJtl4Blk3drmGh+lm19k3pjlH9elG5tmnWImGt9moCHmmuDmnWImoGOmneJmnWImG+DmnOEmXCEl2d+mGiBknBqlGZzlGhzmlyAj21qkWlvmnGHl3OFmmaCmGqAmmuDmWqDmW2CmW2CmmyF"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26160,7 +26199,8 @@
     "hyper": 38,
     "ex": 44,
     "pack": "RB1",
-    "music_id": "11762072-9679-49cf-9d79-58e2b0bb6fdb"
+    "music_id": "11762072-9679-49cf-9d79-58e2b0bb6fdb",
+    "banner": "hnJ+inqEgHSFhHF/hHOAhHaCh3N8fnN/aGmBR1V7UlZzgIiVl6Gik6ChepudZG5+kHh/m31+m319lYKHmn+AmXx+mHp7nIKCkIKFcIOOY3SFhY6VmKChgo+WbJOYYnKAiniBmnx9mX1/mn5/mn1+k3uAlX1/mH5/kIGGjnZ7kXd5g5WYcoWPX29/Z36JYHaFamWChHaCg3WBhIePi4KGf3mFgYWNeoCIeXd/cnV/e4SHbJOXS2t9RVh3TFNzTlh3"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26173,7 +26213,8 @@
     "hyper": 43,
     "ex": 49,
     "pack": "",
-    "music_id": "06bb0e31-0a93-4bcc-a7c5-74506464866d"
+    "music_id": "06bb0e31-0a93-4bcc-a7c5-74506464866d",
+    "banner": "lWtrknBzkW1xj3B0kXR5nG5tjHV8i3R8iniBgnB7hnyHpn97poeBhnVgjHdjqnpzhIKPdXqNe4CRcHeLeH2OkXyCdXWHc3iMdXqNgYGPhX+Lnol9joVwolpHlFlIlI99iHqFg3eDf3qJf3WDenWGfHOChH2JenWEgXqHf3SBdHaJa3SFk3laom5HmXZMfIx1hnaAgXSAh3qEjXyEjHd/jnyCkHqAln2AmH6ApYiGf4yBZnhqrXNJsH9Ip5VmqqWZ"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26199,7 +26240,8 @@
     "hyper": 44,
     "ex": 49,
     "pack": "",
-    "music_id": "3dbd5416-a71b-4fde-8da2-677dda1f46bb"
+    "music_id": "3dbd5416-a71b-4fde-8da2-677dda1f46bb",
+    "banner": "m6Cggo9yl52bmqCgmp+elJqUipGDiJCBfohvdXt3bnN2f4WJiI+TdoNzgY95kpiHjpeKi5OGho5+eoRpeIJliJGEdoJheINjgouAZ2xsdHp+aGVmd36CgYiMjpWJkZSIe4ZreIRmgY12hJGAfIdufox5eIhpfox2hZWPYmZlZmVlYF9fZ2tud3x7g4V/kIyMjpqOcoVZhZuMgJSEfI55gpeMh5uWfJF+fJKOX2dlWltaV1dXXWFfc3lzdXh0kZqS"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26212,7 +26254,8 @@
     "hyper": 38,
     "ex": 47,
     "pack": "IIDX2",
-    "music_id": "0308c1b4-4d96-42bf-a7c9-7a65c81586af"
+    "music_id": "0308c1b4-4d96-42bf-a7c9-7a65c81586af",
+    "banner": "h2ZmcViYdFuLemSGfW2LgW+Sj4OIiXuMp6ZshXiKaFaAfm2Pf2+YgnOVj4uGoap4eG80c1+Rf3CGemWIelyDcFuDemKJemiRf55ZhXiCfG+TgXKSgXGWin+OlJN/nqd2eHdtgXeHhnmPfGqWfGiefm2Ud3xhcWiYgXGNgXGLfHGYgHOVg3STgXGhf2+Xk5yCmJh/g3aRbmN7emyFgW+MhHaIoZ5piH+IiHuMgXCDhHOGeWaciHuPjIOXb2eDkZhx"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26225,7 +26268,8 @@
     "hyper": 40,
     "ex": 47,
     "pack": "Li4",
-    "music_id": "76e13d2f-d83f-4400-8b4f-cd508040d101"
+    "music_id": "76e13d2f-d83f-4400-8b4f-cd508040d101",
+    "banner": "d4ibdoWbdYKbdH+bcXubcHmbe4Gaj5GZd3iVYGaSWmSKaGeEgHuTjoqYe3iTcnSTboCaan2abX6aa3yaanqabHuaaHmaa32ZbXqXZ2CBZlp6Z2WAioWRkYyXfHqTdniSZHuaYXiaYnmaanyaZHmaaXyaZXqabHiXcXORi2mEcWeFZGmHkI+WhYOUdnaRbG+Pbn6aan2aanyac3+bbX2aaXuadnyXhXySfneNcG6IYmWDXWOBi4qUhoWTe3yUcXOS"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26252,7 +26296,8 @@
     "hyper": 40,
     "ex": 46,
     "pack": "",
-    "music_id": "5edf82fa-3a3f-4cfd-975f-e54186dd783c"
+    "music_id": "5edf82fa-3a3f-4cfd-975f-e54186dd783c",
+    "banner": "gn6BgnyBg36Dgn2CfHZ7cm1xcGdsgYCDgHZ5fHJ1g3p8f3Z5fHJ0gnx8f32CeHB0kIqIjISEj4OOioGQi4SSk4WKiHJ2iWpwhWRpgmlsjGtwhWxqg2Joi3V2loqCl4qClJGTjIyTkIuUlIuboaCtpaevn56lm3+JlWJpnIZ+nop/pZGEpIuBn4F9q5eLsqCRlZSVeHN1aWNlenR3d3J0cGpteXR2cmpucGhramFhcmlodm1sdGpqc2hpal9ikl5n"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26265,7 +26310,8 @@
     "hyper": 43,
     "ex": 48,
     "pack": "PK20",
-    "music_id": "1a725f22-4492-4549-9aea-78945eeeb460"
+    "music_id": "1a725f22-4492-4549-9aea-78945eeeb460",
+    "banner": "koyBc4t3a4R0ZIRwa4l2cpF6bYx4fZZ7e5aBjJ10i5hqXntoWXdpX2x0XGZrV2FofYx8hJ+Ae5t1f5x6fJt2gp19fpx4fZt3gJ16h6CCf5x6XXluUmNkWmFlaXBzb3R1fZd9hpyDhJqCiJ+Gh6SDf51/h6CFhqKCmJ+Rj5+JhJ2Ddo1/d36EdHd3pqGVgX94bYx3c5R8ipxzjZ1waYdygI5/fZF4dIx6dIx0ZX9va4J5g42Hi46TiIqManJuW3lb"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26278,7 +26324,8 @@
     "hyper": 42,
     "ex": 48,
     "pack": "PK20",
-    "music_id": "b1ff508f-30e6-4182-88c0-24fa43de0a24"
+    "music_id": "b1ff508f-30e6-4182-88c0-24fa43de0a24",
+    "banner": "k4SMkIGPkYWOkIOMjHaBkHJ7jn11jX16kYWKlIKDlH+ElYaHlZGGjYqBgX94fHpwhW6DfnGMg3CGgGiAenKPg2mAi2x9eXGPgmd+h26BjGx9hnSAkohImYpMgYBjk4RLo36FiHOGfXGLg3CIiW+BjHJ8kXmGjnWDgHuTh3eJpZeXj4lvlY5LmIU/hHdPk4VWo2l8kGt/k299k3OAjniHkXt9lXh3k3d5iGx+lHx8nZBuiYJclYlUi2pFlWJLjXJS"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26291,7 +26338,8 @@
     "hyper": 38,
     "ex": 43,
     "pack": "PK20",
-    "music_id": "97335f2d-c111-4981-ab3f-cff13bcf389c"
+    "music_id": "97335f2d-c111-4981-ab3f-cff13bcf389c",
+    "banner": "fEJ5gEN8fkpyhVN5c054bHR9c3p/ZWtrfHt4jn19jXh7jnt8kIGAg3Z3bW9uc3l6cVpjlG9/i3dplGh6hXZ6dnyEk4yJpISUoXSMo36SonuQoniOo3+So3yQo36SpIqKaWZlimt2jHBwg3R0gIGEeHyDcXZ2oniMoXGLo3+SpIWVoXCJo4GTo32RoXGKkYB/bXV8V1xmhXR8cW91i4yPl5aVfndyiYJ6jHp8kX9/i3h6ind6kHx+jXt8i3x8foF8"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26304,7 +26352,8 @@
     "hyper": 42,
     "ex": 48,
     "pack": "IIDX2",
-    "music_id": "5c342ecf-dd84-4e6a-a6cf-17ad746b2de3"
+    "music_id": "5c342ecf-dd84-4e6a-a6cf-17ad746b2de3",
+    "banner": "f3Fwhn54f3t1mpmVoZ+alpSQkpCOeXdtdnNpY2JcfXlrgH1qi31+g2twgGVsfWRrhXd2dG1me3Zvsa6praunkI+LkpGRgoGDg4OGcnF0g4OHjY2RenqAg4OGeXqAhISIkoOCnpaTl5OOioeDi4iFpaSgj4qIeXd5e3l7dnNvgH56gHJ3g4J9c3duc3Rzgn1/fE1UjH17mpaRmJWQioeDoJuWhV9ohFRhf1xmbWJmcG5ufnx5cHRlcHNpdHlheHtr"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26317,7 +26366,8 @@
     "hyper": 41,
     "ex": 45,
     "pack": "",
-    "music_id": "5760615e-0fb5-4415-90a0-0ef015e9eae4"
+    "music_id": "5760615e-0fb5-4415-90a0-0ef015e9eae4",
+    "banner": "Z2defnRshnV2iXh4iHR3iHl4inl4inp5hm5vinN5hHJ1g3B1hW10im12iHF0W2FrV1dWjXt/nIaXnIKXnIKXnIuYnICWnIWXkXZ4nH+WnH+WnHyRnIGXnIiYmn2KW2JtWV5maWNji3J7nHqNnHmGnHWNnHqGnHWNmHqDnHiMnHyHnHyGnHuGlHZ4amBeWmBpW2JtXGVzdWpvhXJ9hXR7hnR4in2DkIaOkYCNk4mQkIaOkoONkIiOjX6GeX2EdXqC"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26344,7 +26394,8 @@
     "hyper": 41,
     "ex": 46,
     "pack": "Li4",
-    "music_id": "a06d0d71-827c-4fd8-b6ee-03cd7cb20328"
+    "music_id": "a06d0d71-827c-4fd8-b6ee-03cd7cb20328",
+    "banner": "kYFip5ZymophpZZin5BiinFSkn5aknxVl4NckXtonouYpY2bn4WWooeToYSOn4eKfnphjXtwUFVRgXpamoxse2h6fGp8f257fGt8eWZ3fGiBj3WKgWuChnKHfGiBfGV+k4Ntj3xzhnpzlXxxmIZqfml3i3qCg3FvgW5windvj3yNk3mOjXCDj3iJjXmLi3GDi3R4moV+n4N6m4Ruj3Vsnn+MnoOLlIFgmIdli3NvkXqKiXGDdl96jG97j3aCj3WF"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26357,7 +26408,8 @@
     "hyper": 42,
     "ex": 48,
     "pack": "RB1",
-    "music_id": "628deb31-d8cc-403d-aae6-3bb43a5c6b4f"
+    "music_id": "628deb31-d8cc-403d-aae6-3bb43a5c6b4f",
+    "banner": "lIyPnZeXfnuMZmaBaGiEbWyFdHGFbG+GeHKEdHOGbm2FdXGEcG2BgHd/mHt1iXB1b2tuj4qMnpSUi36Dmo2OpJeMlYqInZWZlZOWoJGKlXp1mIN6hXlvgHBmf21mcV5jZVtlc2dtfWZqmIeFn42Gn4yBoZCLsqissKWpnIqGmoeApJGGkXpufW1lbWdrb2Jpf3B7dHGHeniLcGt/cGuBeXeKbm+GdHGGfXmNaWd+b26FenWGd3GAaWd6dXSKgneE"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26370,7 +26422,8 @@
     "hyper": 37,
     "ex": 43,
     "pack": "RB1",
-    "music_id": "b55a8b56-f832-4938-9af3-a5d529a556d6"
+    "music_id": "b55a8b56-f832-4938-9af3-a5d529a556d6",
+    "banner": "jnptaXCVZmWGkHt9f2l4bl1zZGF/fF9shmpkjWtjkXBwmoWEm4eAkXp6km5jkXNlmIGdlnidlnudl3ydlnidl3qYkXWQkneVl3+dlnedl3udl36dkm6Pl3mSl32dmH6ShYVsfHR2jmWOj2SQlHB1kXV/l3mBimh0lHuWjmOQkGuDjG2GkWqOjGuBXHGRh4hmi4ReeW5qh258lIGDe2RukG5olHt1g2tklXRrdF58gW5/kn2GfGqCZWaOWnaRjoZd"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26437,7 +26490,8 @@
     "hyper": 39,
     "ex": 46,
     "pack": "",
-    "music_id": "1479bb7b-f2c5-4add-b09b-a147cabd058c"
+    "music_id": "1479bb7b-f2c5-4add-b09b-a147cabd058c",
+    "banner": "lZGRgZCdkpaehJmeaJOeVIyeToqeT3ydU2ScUmqcUoueZpWegJufgpufXHKdWWichIOQeH+Oe4GSbnqQcX2QfoeUb36QcHyMb3WPb3aRaniPbnyPeYOSeoOScn2SgG6FmmtzeHd6YmVra2xvbm9zeXp8bW5xdHd5c3V4fnp6cHJ4a2tvcXJ0c3N3fHx9hHB0nmVsnWxsh5GXkpaeeIucg3x2ioiHhYqLh4F/iYSEjISFjG5shoSFhoSFh4SFhoOE"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26450,7 +26504,8 @@
     "hyper": 36,
     "ex": 42,
     "pack": "",
-    "music_id": "dc727a3e-a59f-4ce4-8c8f-a4ba9cd7761e"
+    "music_id": "dc727a3e-a59f-4ce4-8c8f-a4ba9cd7761e",
+    "banner": "n5+Ao6OIkY90enltcG9tcG5qc3BpeXZxh4BueHVvfXlrh35phH1rhX1shHxpiH9lrKV/l5N9gH9xZ2ZlcXFvcW9rd3JrfHVpfnltf3tthH5vioJsiX5pkoZviYJ0l4tsg35qhYFzbm5scG9tdHR0fn16iomJeXZzcXBvdnVyhYB1e3duiYeAjIV0ioBslYZkY2NjZGNjZGRki4mFmZmWp6aanZ2bmZmYmpeVmpiUlpSSmJeVk5KQmZiWnZyYo5+Z"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26477,7 +26532,8 @@
     "hyper": 40,
     "ex": 46,
     "pack": "Li7",
-    "music_id": "fca94111-4e18-42ea-81a4-e2bcb9f6c2a0"
+    "music_id": "fca94111-4e18-42ea-81a4-e2bcb9f6c2a0",
+    "banner": "cmNjhHFwl25un25sn3NymGxslmZmmmxsnW5ukmdnlmtrlHR0jHZ2g3Z2hnZ2gGNjdmppjmdmk3V0hG1tloODh3JylIqKl4+PiXJyp6amhn5+qaiog3l5qqiojGhoj2pqlGxshWRkkYyMlJCQlZCQlZCQkYuLhHV1j3d3moGApImIkn59hXl5g3p6ioKChYKCk2NjiXRziXt6hXFxjnNzhGppjmhon3NynHJxl2xriWpqi4eHg35+h39/iH19fG5u"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26504,7 +26560,8 @@
     "hyper": 35,
     "ex": 43,
     "pack": "PK20",
-    "music_id": "00cee453-ec58-4907-bc98-aceb3d21559b"
+    "music_id": "00cee453-ec58-4907-bc98-aceb3d21559b",
+    "banner": "fGluhXF1iHh7kY6SmoSCj46TjYiAjX5soJlzlpJ0jHVtiF1Rm5qcloeClGxtlpKVbm15eoSWeYudb4iHhnhqbo2KdIabZ2RtdGZkc250e3V7em5uhX6Ff3+PfXaEfnqIjYqPh5KeZJBsWoNebHVeYYxlc5V0gYGIhXFxhZGjgpCihYGNgX2KeX+PgHd+k3x4ioB/d5mFZ4FcYXNaYm5ZZoJeZoNdgn6FkpykgI2ciJKcjH6HjJaih5Ske3R4iV9Q"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26544,7 +26601,8 @@
     "hyper": 39,
     "ex": 45,
     "pack": "RB1",
-    "music_id": "14a268c5-09d4-4f6d-80a0-75ef6a031f1d"
+    "music_id": "14a268c5-09d4-4f6d-80a0-75ef6a031f1d",
+    "banner": "am1ubnFyb3NzbXBwbXNzaW9vcHd0bXNzcXR2cnR0aGtrg4ODmpiXmpiXk5OScHJyfH19fH19goKCeXp6gYKCd318hYWFgYGBg4ODgoKBlJSSnpycqaalnJuaj4+Pd3t7ZWlpZWlpbG9vfn9/gIGCgYSEbnR1bW9vbnBwmpiWpKGgpqSjgIOCoJ6dm5qaam5uZWlpZWlpZmtrcXV1dnl5c3d5bHN0ZWhojIuLoZ+ekZKQhIaFi4yLnp2ch4eGaGtr"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -26571,7 +26629,8 @@
     "hyper": 38,
     "ex": 44,
     "pack": "PK20",
-    "music_id": "7f3c6355-4ca1-4c70-9069-b324c42c9bb6"
+    "music_id": "7f3c6355-4ca1-4c70-9069-b324c42c9bb6",
+    "banner": "iXFvjXNwiXp6l5GQmoJ+kY2Pj4h+mIRsnZd1l49xi3VtiWFVmZeXkIWBoHJsppaNiW1nmI2Jd4eXb4eGcHh1bomJeYeXdWFgdF9bdm9yg36BfHZ6eICPenmIn25qoX54kIWCho+WZZFmXYVXb25XYYtXepV2hnRsgG1ujpOahY+blomKgn2IcnSAinx8lX12jYB8dpV/Z35iY3JXZHBdbIRnaoJphXh1jZWfipGZg42YkoCCjpWdh5Gbgnt8imNV"
   },
   {
     "ver": "pop'n music Jam&Fizz",
@@ -29973,6 +30032,19 @@
   },
   {
     "ver": "pop'n music Lively",
+    "genre": "エクスルネッサンス",
+    "title": "XENOViA",
+    "artist": "BlackY",
+    "bpm": "208",
+    "easy": 15,
+    "normal": 30,
+    "hyper": 43,
+    "ex": 49,
+    "pack": "jb2",
+    "music_id": "97fc6cd1-5f6f-43df-a7bb-cc3a04b14f74"
+  },
+  {
+    "ver": "pop'n music Lively",
     "genre": "",
     "title": "紅蓮華",
     "artist": "♪♪♪♪♪ (LiSA)",
@@ -29999,6 +30071,45 @@
   },
   {
     "ver": "pop'n music Lively",
+    "genre": "サムライコール",
+    "title": "拙者拙者拙者拙者",
+    "artist": "ヒゲドライバー & ゆよゆっぺ",
+    "bpm": "195",
+    "easy": 9,
+    "normal": 26,
+    "hyper": 39,
+    "ex": 46,
+    "pack": "jb2",
+    "music_id": "dfb409bc-298b-4148-af49-b540579906f1"
+  },
+  {
+    "ver": "pop'n music Lively",
+    "genre": "ドラムンベース",
+    "title": "squall",
+    "artist": "猫叉Master+",
+    "bpm": "190",
+    "easy": 9,
+    "normal": 29,
+    "hyper": 38,
+    "ex": 45,
+    "pack": "jb2",
+    "music_id": "a77aa864-2957-4ddb-90d9-153cb85277d5"
+  },
+  {
+    "ver": "pop'n music Lively",
+    "genre": "ナウストリーミング",
+    "title": "Noob実況24時!",
+    "artist": "ARM × かたほとり ft.ちょこ",
+    "bpm": "178",
+    "easy": 10,
+    "normal": 23,
+    "hyper": 38,
+    "ex": 45,
+    "pack": "jb2",
+    "music_id": "850b0a72-43d2-469f-b570-16852f299238"
+  },
+  {
+    "ver": "pop'n music Lively",
     "genre": "ネメシスコア",
     "title": "GEMINI LA2ER",
     "artist": "ミカルコスモ(せらみかる×cosMo＠暴走P)",
@@ -30009,6 +30120,32 @@
     "ex": 49,
     "pack": "Li2",
     "music_id": "e91d707a-c90a-4882-86b7-2ddb63b05be7"
+  },
+  {
+    "ver": "pop'n music Lively",
+    "genre": "ハードエレクトリックポップ",
+    "title": "concon",
+    "artist": "S-C-U",
+    "bpm": "190",
+    "easy": 8,
+    "normal": 28,
+    "hyper": 38,
+    "ex": 47,
+    "pack": "jb2",
+    "music_id": "a6067927-beb1-40fa-8cfb-b378dabaa2d0"
+  },
+  {
+    "ver": "pop'n music Lively",
+    "genre": "ハードルネッサンス4",
+    "title": "ALBIDA",
+    "artist": "DJ YOSHITAKA",
+    "bpm": "185",
+    "easy": 13,
+    "normal": 29,
+    "hyper": 42,
+    "ex": 48,
+    "pack": "jb2",
+    "music_id": "a441b875-0168-4bca-93f5-070454fd210d"
   },
   {
     "ver": "pop'n music Lively",
@@ -30048,6 +30185,19 @@
     "ex": 39,
     "pack": "版/新",
     "music_id": "e8e585e0-e2bd-475d-9142-b46e3dfe9216"
+  },
+  {
+    "ver": "pop'n music Lively",
+    "genre": "J-ハウス",
+    "title": "Special One",
+    "artist": "kors k",
+    "bpm": "128",
+    "easy": 9,
+    "normal": 27,
+    "hyper": 37,
+    "ex": 42,
+    "pack": "jb2",
+    "music_id": "8108ec07-b017-49e3-a662-a7600bd80ce9"
   },
   {
     "ver": "pop'n music Lively",

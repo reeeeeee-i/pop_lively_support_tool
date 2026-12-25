@@ -4,8 +4,8 @@
   "key_id": "1b082662baf04d60",
   "kind": "music-list",
   "name": "popn_music_list.json",
-  "version": "13",
-  "sha256": "f3485d1088dce43119e500bee21d99f24abe724df33f3b4ee3899c8dcf0b29bf",
-  "size": 1209246,
-  "signature": "c43ed45e144c2186db76fb351c6e54ab0392becc10bdf7e53860537d76bc21da855b442d8d2a4fa3c3801fb73c56316e636fa2c5b9166bacef02125391f95007"
+  "version": "14",
+  "sha256": "0c9178f4581801177a467fb7b2bb3430785cafb94dd854ed9d9a7d083a2bda8b",
+  "size": 1224327,
+  "signature": "af26c99acc6b9ffa952636c79b0454b6d35029e86dd4794510d1fbc81fed86127ac880dcad136f456c9a82fbb801820b86411e3c7056b6327df39b8ddcf97908"
 }
